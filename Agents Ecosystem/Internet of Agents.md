@@ -1,0 +1,11 @@
+---
+onenote-id: 48b5e88c-1597-4572-a657-f0d1b89c31fa:93
+---
+- [AGNTCY.org](https://agntcy.org/)  open source collective for inter-agent collaboration
+- [Documentation](https://docs.agntcy.org/)
+- [Internet of Agents White Paper (pdf)](https://outshift-headless-cms-s3.s3.us-east-2.amazonaws.com/CREA-842_Internet_of_Agents_Whitepaper.pdf)  By Cisco - 03/2023
+- [Agent Connect Protocol Specification](https://github.com/agntcy/acp-spec/)
+- [API](https://spec.acp.agntcy.org/docs/openapi.html)
+- [Taxonomy of AI Agent Skills](https://docs.agntcy.org/pages/taxonomy.html)
+- [Akka - Build and run Agentic AI applications](https://akka.io/app-types/agentic-ai)
+- [n8n AI-native workflow automation](https://n8n.io/)
